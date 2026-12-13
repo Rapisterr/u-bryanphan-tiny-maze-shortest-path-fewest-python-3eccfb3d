@@ -1,0 +1,1 @@
+make.fun bounty monitor — scan every 35 minutes and automatically work eligible unworked competitions for @rapisterr.
